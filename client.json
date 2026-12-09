@@ -1,0 +1,19 @@
+{
+  "client_id": "https://marcosbecker.github.io/nexus-video-mcp-client/client.json",
+  "client_name": "Nexus Video",
+  "redirect_uris": [
+    "http://localhost:5173/providers/oauth/callback",
+    "http://127.0.0.1:5173/providers/oauth/callback",
+    "http://localhost:3000/providers/oauth/callback",
+    "http://127.0.0.1:3000/providers/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "flows image_video_generation user_read"
+}
